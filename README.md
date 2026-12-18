@@ -1,6 +1,6 @@
-# Miuix Studio Releases
+# Miuix Studio
 
-Miuix Studio 公开安装包发布仓库。应用源码与构建流水线位于私有仓库 `fsym668/app-build`，本仓库仅用于存放可公开下载的 APK 产物。
+Miuix Studio 公开仓库，目前用于发布安装包。应用源码与构建流水线位于私有仓库 `fsym668/app-build`，默认仅存放可公开下载的 APK 产物；如决定开源，会再把源码同步到本仓库。
 
 ## 最新版本
 
@@ -12,10 +12,10 @@ Miuix Studio 公开安装包发布仓库。应用源码与构建流水线位于�
 ### 下载
 
 **APK 直链：**
-<https://github.com/fsym668/miuix-studio-releases/releases/download/miuix-studio-v1.0.0/MiuixStudio-v1.0.0.apk>
+<https://github.com/fsym668/miuix-studio/releases/download/miuix-studio-v1.0.0/MiuixStudio-v1.0.0.apk>
 
 **发布页：**
-<https://github.com/fsym668/miuix-studio-releases/releases/tag/miuix-studio-v1.0.0>
+<https://github.com/fsym668/miuix-studio/releases/tag/miuix-studio-v1.0.0>
 
 ## 应用简介
 
